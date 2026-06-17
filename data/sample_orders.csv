@@ -1,0 +1,5 @@
+customer_name,phone,amount,status,order_date
+ Alice ,13800138000,199.90, paid ,2026/01/02
+Bob,13900139000,88,pending,2026-01-03
+Charlie,,320.5,PAID,2026.01.04
+Alice,13800138000,199.90,paid,2026/01/02

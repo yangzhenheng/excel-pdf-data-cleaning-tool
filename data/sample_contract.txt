@@ -1,0 +1,5 @@
+Demo PDF text source:
+Supplier: Demo Tech Ltd.
+Contract Amount: 120000 RMB
+Keywords: invoice, delivery, acceptance, payment
+Payment term: 30 days after acceptance.
